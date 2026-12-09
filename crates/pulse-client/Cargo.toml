@@ -1,0 +1,21 @@
+[package]
+name = "pulse-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "GPUI native desktop music player client for Pulse."
+
+[lints]
+workspace = true
+
+[dependencies]
+pulse-core.workspace = true
+pulse-protocol.workspace = true
+pulse-audio.workspace = true
+pulse-database.workspace = true
+pulse-metadata.workspace = true
+pulse-lyrics.workspace = true
+pulse-sync.workspace = true
+pulse-integrations.workspace = true

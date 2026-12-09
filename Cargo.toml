@@ -1,0 +1,37 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/pulse-core",
+    "crates/pulse-protocol",
+    "crates/pulse-audio",
+    "crates/pulse-database",
+    "crates/pulse-metadata",
+    "crates/pulse-lyrics",
+    "crates/pulse-sync",
+    "crates/pulse-integrations",
+    "crates/pulse-server",
+    "crates/pulse-client",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["Pulse Contributors"]
+rust-version = "1.85"
+
+[workspace.dependencies]
+pulse-core = { path = "crates/pulse-core" }
+pulse-protocol = { path = "crates/pulse-protocol" }
+pulse-audio = { path = "crates/pulse-audio" }
+pulse-database = { path = "crates/pulse-database" }
+pulse-metadata = { path = "crates/pulse-metadata" }
+pulse-lyrics = { path = "crates/pulse-lyrics" }
+pulse-sync = { path = "crates/pulse-sync" }
+pulse-integrations = { path = "crates/pulse-integrations" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }

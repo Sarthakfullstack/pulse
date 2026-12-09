@@ -1,0 +1,22 @@
+# Pulse Server Example Configuration
+# Copy to ~/.config/pulse/server.toml or alongside the pulse-server binary
+
+[server]
+host = "0.0.0.0"
+port = 8080
+
+[database]
+path = "pulse-server.db"
+
+[library]
+music_dirs = ["/mnt/music"]
+scan_on_startup = true
+
+[auth]
+# Replace with a strong random secret before running in production
+jwt_secret = "change-me-in-production"
+access_token_ttl_secs = 900
+refresh_token_ttl_secs = 2592000
+
+[transcoding]
+default_quality = "high"  # "low", "normal", "high", "lossless"

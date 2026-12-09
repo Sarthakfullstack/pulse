@@ -1,0 +1,13 @@
+[package]
+name = "pulse-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Shared domain types, configuration, and error types for Pulse."
+
+[lints]
+workspace = true
+
+[dependencies]

@@ -1,0 +1,28 @@
+# Pulse Client Example Configuration
+# Copy to ~/.config/pulse/client.toml (Linux/macOS) or %APPDATA%\pulse\client.toml (Windows)
+
+[library]
+music_dirs = ["~/Music", "/mnt/nas/music"]
+scan_on_startup = true
+
+[playback]
+default_volume = 80
+crossfade_duration_ms = 5000
+gapless = true
+replay_gain = "album"    # "track", "album", or "off"
+
+[equalizer]
+enabled = true
+preset = "flat"          # or "bass_boost", "vocal", "custom"
+
+[server]
+url = "https://pulse.myserver.com"
+auto_connect = true
+streaming_quality = "high"  # "low", "normal", "high", "lossless"
+
+[discord]
+rich_presence = true
+show_listen_along = true
+
+[ui]
+theme = "dark"           # "dark" or "light"

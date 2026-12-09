@@ -1,0 +1,19 @@
+[package]
+name = "pulse-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Self-hosted Axum streaming and sync server for Pulse."
+
+[lints]
+workspace = true
+
+[dependencies]
+pulse-core.workspace = true
+pulse-protocol.workspace = true
+pulse-database.workspace = true
+pulse-metadata.workspace = true
+pulse-audio.workspace = true
+pulse-sync.workspace = true

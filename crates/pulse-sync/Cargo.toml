@@ -1,0 +1,15 @@
+[package]
+name = "pulse-sync"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Library sync protocol and conflict resolution for Pulse."
+
+[lints]
+workspace = true
+
+[dependencies]
+pulse-core.workspace = true
+pulse-protocol.workspace = true

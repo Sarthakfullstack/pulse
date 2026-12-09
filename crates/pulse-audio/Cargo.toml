@@ -1,0 +1,14 @@
+[package]
+name = "pulse-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Audio playback, decoding, DSP pipeline, and automix engine for Pulse."
+
+[lints]
+workspace = true
+
+[dependencies]
+pulse-core.workspace = true
